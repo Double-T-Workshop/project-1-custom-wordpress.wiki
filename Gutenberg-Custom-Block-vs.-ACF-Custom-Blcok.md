@@ -3,10 +3,10 @@ Overview: Gutenberg custom blocks are built directly using JavaScript (typically
 
 ### Pros:
 
-**Native Integration: **Seamlessly integrates with the block editor, providing a true block-editing experience.
-JavaScript/React Flexibility: Allows for more complex and interactive content, leveraging React for dynamic UIs.
-Customizable Controls: Provides access to customizable block controls, such as alignment and color settings.
-Future-Proof: Continues to evolve with WordPress core, meaning it stays up-to-date with editor enhancements.
+* Native Integration: Seamlessly integrates with the block editor, providing a true block-editing experience.
+* JavaScript/React Flexibility: Allows for more complex and interactive content, leveraging React for dynamic UIs.
+* Customizable Controls: Provides access to customizable block controls, such as alignment and color settings.
+* Future-Proof: Continues to evolve with WordPress core, meaning it stays up-to-date with editor enhancements.
 
 ### Cons:
 
